@@ -12,7 +12,7 @@ I built it as the **producer, designer and reviewer** of a team of AI coding age
 
 <video src="media/trailer.mp4" poster="media/trailer-poster.jpg" controls muted playsinline preload="none" style="width:100%;max-width:960px;border-radius:8px"></video>
 
-*Trailer, rendered by a script in CI from scripted in-game shots (no screen recording, no editing by hand).*
+*Trailer, rendered by a script from scripted in-game shots (no screen recording, no editing by hand). It opens on a calm planting moment, builds from a single trick shot to a triple, and ends on one kick that bounces off a toy, clips a seagull and splashes into the fish's mouth.*
 
 ## From day 1 to now
 
