@@ -7,7 +7,7 @@
 **Fizzarium** is a cosy incremental game (Godot 4; Android, PC, web) that I built as the producer, designer and reviewer of a team of AI coding agents: parallel agent threads, design docs, playtest-driven iteration, CI builds on every change, and strict asset licensing. Not one-shot prompting.
 
 - **Case study with trailer, early vs current shots and what it shows:** https://bcavz.github.io/showcase/ ([source](showcase/index.md))
-- **Play it:** https://izzyproductions.itch.io/fizzarium
+- **Play it:** https://bcavz.github.io/Fizzarium/play/ (also on [itch.io](https://izzyproductions.itch.io/fizzarium))
 - **The playbook I use:** [showcase/playbook.md](showcase/playbook.md)
 
 | Day 1 | Now |
@@ -19,7 +19,7 @@
 Public pages for Izzy Productions, served at https://bcavz.github.io/
 
 - `Fizzarium/privacy-policy/`: Fizzarium privacy policy (URL used in the Google Play listing; keep it stable)
-- `Fizzarium/play/`: redirect to the itch.io page (the game used to be hosted here)
+- `Fizzarium/play/`: the web build of the game (exported from the private repo; update by re-exporting the Web preset and copying `build/web/*` here)
 
 The game source is in a private repository. These pages are © Izzy Productions, all rights reserved.
 

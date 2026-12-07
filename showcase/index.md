@@ -8,7 +8,7 @@ title: Fizzarium – directing AI agents to ship a game
 
 I built it as the **producer, designer and reviewer** of a team of AI coding agents (Claude). The agents wrote the code. My job was the one a game director has: set the vision, split it into work, make the calls, playtest, and say "not good enough yet".
 
-[Play it in your browser on itch.io](https://izzyproductions.itch.io/fizzarium) · [My playbook for working this way](playbook/)
+[Play it in your browser](/Fizzarium/play/) (also on [itch.io](https://izzyproductions.itch.io/fizzarium)) · [My playbook for working this way](playbook/)
 
 <video src="media/trailer.mp4" poster="media/trailer-poster.jpg" controls muted playsinline preload="none" style="width:100%;max-width:960px;border-radius:8px"></video>
 
